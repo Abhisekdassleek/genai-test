@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f6fb" />
+    <title>Light & Dark</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="toggle-track" aria-hidden="true">
+          <span class="toggle-thumb">
+            <svg class="sun-icon" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8" />
+              <path d="M12 2.5V5M12 19V21.5M21.5 12H19M5 12H2.5M18.72 5.28L17 7M7 17L5.28 18.72M18.72 18.72L17 17M7 7L5.28 5.28" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" fill="none">
+              <path d="M20 15.25A8.5 8.5 0 019.75 4a8.5 8.5 0 1010.25 11.25z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </span>
+        <span class="toggle-label" id="toggleLabel">Light mode</span>
+      </button>
+
+      <section class="card" aria-live="polite">
+        <div class="scene">
+          <div class="glow" aria-hidden="true"></div>
+          <svg class="lamp" viewBox="0 0 280 330" fill="none" aria-label="Desk lamp illustration">
+            <path class="lamp-shade" d="M91 109h98l35 69H56l35-69z" />
+            <path class="lamp-rim" d="M56 178h168" />
+            <path class="lamp-arm" d="M140 178v106" />
+            <path class="lamp-base" d="M87 284h106c11 0 20 9 20 20H67c0-11 9-20 20-20z" />
+            <circle class="lamp-bulb" cx="140" cy="178" r="10" />
+          </svg>
+        </div>
+        <h1 id="title">Good morning</h1>
+        <p id="subtitle">Choose the atmosphere that feels right.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
